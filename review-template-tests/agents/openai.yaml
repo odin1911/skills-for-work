@@ -1,0 +1,6 @@
+interface:
+  display_name: "模板测试质量检查"
+  short_description: "手动检查实现职责稳定后的模板测试归属、必要性与断言有效性"
+  default_prompt: "使用 $review-template-tests 检查本系列测试归属和必要性，列出保留、删除或替换建议，先不修改。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,28 @@
+{
+  "description": "Personal opt-in task gate: exact repository and registered session only",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 -B /Users/limin/.codex/tools/workflow-gate-review/gate_adapter.py hook",
+            "timeout": 15,
+            "statusMessage": "Checking this session’s registered task"
+          }
+        ]
+      }
+    ],
+    "Interrupt": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 -B /Users/limin/.codex/tools/workflow-gate-review/gate_adapter.py hook",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

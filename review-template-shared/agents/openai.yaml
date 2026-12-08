@@ -1,0 +1,6 @@
+interface:
+  display_name: "模板公共实现检查"
+  short_description: "手动检查模板复用、公共迁移和新模板接入时的共享实现边界"
+  default_prompt: "使用 $review-template-shared 检查本系列公共实现与现有组件能力，先汇报，不修改代码。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/workflow-gate-review/pilot-state/
+/workflow-gate-review/task-records/
+/workflow-gate-review/backups/
+/workflow-gate-review/*results.json
+/workflow-gate-review/*.log
