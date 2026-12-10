@@ -2,15 +2,16 @@
 
 本项目用于管理个人技能和工具的版本迭代。
 
-## 模板审查技能
+## 模板验收与审查技能
 
 | 目录 | 用途 |
 | --- | --- |
+| [verify-template](verify-template/SKILL.md) | 阶段完成声明、验收证据和剩余缺口核对 |
 | [review-template-shared](review-template-shared/SKILL.md) | 公共实现职责、复用和成员接入审查 |
 | [review-template-tests](review-template-tests/SKILL.md) | 测试职责、必要性与断言有效性审查 |
 | [review-template-performance](review-template-performance/SKILL.md) | 渲染、动画及资源处理性能审查 |
 
-三个技能均为显式调用，包含 `agents/openai.yaml`；不会因安装自动执行审查。
+四个技能均为显式调用，包含 `agents/openai.yaml`；不会因安装自动执行审查。
 
 安装或更新时，将对应完整目录复制到 `~/.codex/skills/`。先核对本机未入库修改，避免覆盖。以后在本仓库维护，验证后同步到使用目录。
 

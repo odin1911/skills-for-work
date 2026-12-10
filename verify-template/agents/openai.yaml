@@ -1,0 +1,6 @@
+interface:
+  display_name: "模板阶段复核"
+  short_description: "手动核对模板当前阶段的完成声明、验收证据和剩余缺口"
+  default_prompt: "使用 $verify-template 核对本阶段的完成情况与验收证据，先汇报，不修改代码。"
+policy:
+  allow_implicit_invocation: false
